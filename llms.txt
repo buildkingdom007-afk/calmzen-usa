@@ -1,0 +1,29 @@
+# CalmZen USA Ordering Guide
+
+> Independent guide to ordering and returning CalmZen, a nerve support supplement by Empzen, in the USA; affiliate-funded and unconnected to the brand. Facts checked 4 December 2026.
+
+## Key facts
+- Each bottle contains 30 capsules; one daily with water.
+- Allergen statement: none printed on the label.
+- Ordered online with BuyGoods checkout; phone support (719) 508-6338.
+- Returns: RMA first, then all bottles back within 180 days of purchase.
+- No published trial of the finished formula was found.
+- Label lines (per serving): Magnesium (as Magnesium Glycinate) 80 mg (19% DV); Alpha Lipoic Acid Part of 575 mg proprietary blend; Butcher's Broom (Ruscus aculeatus) Root Extract Part of 575 mg proprietary blend; L-Carnitine Part of 575 mg proprietary blend; Turmeric (Curcuma longa) Rhizome Extract, 95% Curcuminoids Part of 575 mg proprietary blend; Coenzyme Q10 (as Ubiquinone) Part of 575 mg proprietary blend
+- Prices per order page: Single-Bottle Order $69/bottle, total $69 (Single-bottle shipping: $9.99), Six-Bottle Order $47/bottle, total $282 (Ships free; 3 guides), Three-Bottle Order $59/bottle, total $177 (Ships free; 2 guides)
+- Seller guarantee: 180 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://calmzen-usa.vercel.app/): overview and product information
+- [Benefits](https://calmzen-usa.vercel.app/#benefits)
+- [How It Works](https://calmzen-usa.vercel.app/#how-it-works)
+- [Ingredients](https://calmzen-usa.vercel.app/#ingredients)
+- [Pricing](https://calmzen-usa.vercel.app/#pricing)
+- [FAQ](https://calmzen-usa.vercel.app/#faqs)
+- [Sources](https://calmzen-usa.vercel.app/#sources): educational resources
+- [Privacy Policy](https://calmzen-usa.vercel.app/privacy-policy/)
+- [Terms of Use](https://calmzen-usa.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://calmzen-usa.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://calmzen-usa.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://calmzen-usa.vercel.app/shipping-policy/)
+- [Refund Policy](https://calmzen-usa.vercel.app/refund-policy/)
